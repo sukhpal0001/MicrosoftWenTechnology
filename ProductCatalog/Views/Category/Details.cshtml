@@ -1,0 +1,78 @@
+﻿@model ProductCatalog.Models.Category
+
+@{
+    ViewData["Title"] = "Category Details";
+}
+
+<div class="card shadow-sm mb-4">
+    <div class="card-body">
+        <h2 class="text-primary mb-3">Category Details</h2>
+
+        <p class="fs-5">
+            <strong>Category Name:</strong>
+            <span class="text-dark">@Model.CategoryName</span>
+        </p>
+
+        <a asp-controller="Product"
+           asp-action="Create"
+           asp-route-categoryId="@Model.Id"
+           class="btn btn-success">
+            + Add Product to This Category
+        </a>
+    </div>
+</div>
+
+<h4 class="mb-3 text-secondary">Products in this Category</h4>
+
+@if (Model.Products.Any())
+{
+    <table class="table table-hover table-bordered align-middle shadow-sm">
+        <thead class="table-primary">
+            <tr>
+                <th>Name</th>
+                <th style="width: 150px;">Price</th>
+                <th class="text-center" style="width: 260px;">Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var product in Model.Products)
+            {
+                <tr>
+                    <td class="fw-semibold">
+                        <a asp-controller="Product"
+                           asp-action="Details"
+                           asp-route-id="@product.Id"
+                           class="text-decoration-none">
+                            @product.ProductName
+                        </a>
+                    </td>
+                    <td>@product.ProductPrice.ToString("C")</td>
+                    <td class="text-center">
+                        <a asp-controller="Product" asp-action="Details" asp-route-id="@product.Id"
+                           class="btn btn-info btn-sm me-1">
+                            Details
+                        </a>
+                        <a asp-controller="Product" asp-action="Edit" asp-route-id="@product.Id"
+                           class="btn btn-warning btn-sm me-1">
+                            Edit
+                        </a>
+                        <a asp-controller="Product" asp-action="Delete" asp-route-id="@product.Id"
+                           class="btn btn-danger btn-sm">
+                            Delete
+                        </a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+else
+{
+    <div class="alert alert-info shadow-sm">
+        No products have been added to this category yet.
+    </div>
+}
+
+<a asp-action="Index" class="btn btn-secondary mt-3">
+    ← Back to Categories
+</a>

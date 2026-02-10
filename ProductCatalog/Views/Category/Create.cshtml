@@ -1,0 +1,36 @@
+﻿@model ProductCatalog.Models.Category
+
+@{
+    ViewData["Title"] = "Create Category";
+}
+
+<div class="card shadow-sm">
+    <div class="card-body">
+        <h2 class="text-primary mb-4">Create New Category</h2>
+
+        <form asp-action="Create" method="post">
+            @Html.AntiForgeryToken()
+
+            <div class="mb-3">
+                <label asp-for="CategoryName" class="form-label fw-semibold"></label>
+                <input asp-for="CategoryName" class="form-control" placeholder="Enter category name" />
+                <span asp-validation-for="CategoryName" class="text-danger"></span>
+            </div>
+
+            <div class="mt-4">
+                <button type="submit" class="btn btn-success me-2">
+                    Create
+                </button>
+                <a asp-action="Index" class="btn btn-secondary">
+                    Back to Categories
+                </a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

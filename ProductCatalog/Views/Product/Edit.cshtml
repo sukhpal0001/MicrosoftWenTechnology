@@ -1,0 +1,43 @@
+﻿@model ProductCatalog.Models.Product
+@{
+    ViewData["Title"] = "Edit Product";
+}
+
+<div class="card shadow-sm">
+    <div class="card-body">
+        <h2 class="mb-4 text-primary">Edit Product</h2>
+
+        <form asp-action="Edit" method="post">
+            @Html.AntiForgeryToken()
+            <input type="hidden" asp-for="Id" />
+
+            <div class="mb-3">
+                <label asp-for="ProductName" class="form-label fw-semibold"></label>
+                <input asp-for="ProductName" class="form-control" />
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="ProductPrice" class="form-label fw-semibold"></label>
+                <input asp-for="ProductPrice" class="form-control" />
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="ImageUrl" class="form-label fw-semibold">Image URL</label>
+                <input asp-for="ImageUrl" class="form-control" />
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Description" class="form-label fw-semibold"></label>
+                <textarea asp-for="Description" class="form-control"></textarea>
+            </div>
+
+            <div class="mb-4">
+                <label asp-for="CategoryId" class="form-label fw-semibold">Category</label>
+                <select asp-for="CategoryId" asp-items="ViewBag.Categories" class="form-select"></select>
+            </div>
+
+            <button type="submit" class="btn btn-primary me-2">Save</button>
+            <a asp-action="Index" class="btn btn-secondary">Back</a>
+        </form>
+    </div>
+</div>

@@ -1,0 +1,363 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sukhp\\OneDrive\\Desktop\\Assignment2\\ProductCatalog\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6ADF3726-0CBB-2B8F-94C2-74F08CC8501C}|ProductCatalog\\ProductCatalog.csproj|c:\\users\\sukhp\\onedrive\\desktop\\assignment2\\productcatalog\\productcatalog\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6ADF3726-0CBB-2B8F-94C2-74F08CC8501C}|ProductCatalog\\ProductCatalog.csproj|solutionrelative:productcatalog\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ADF3726-0CBB-2B8F-94C2-74F08CC8501C}|ProductCatalog\\ProductCatalog.csproj|c:\\users\\sukhp\\onedrive\\desktop\\assignment2\\productcatalog\\productcatalog\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6ADF3726-0CBB-2B8F-94C2-74F08CC8501C}|ProductCatalog\\ProductCatalog.csproj|solutionrelative:productcatalog\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ADF3726-0CBB-2B8F-94C2-74F08CC8501C}|ProductCatalog\\ProductCatalog.csproj|c:\\users\\sukhp\\onedrive\\desktop\\assignment2\\productcatalog\\productcatalog\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6ADF3726-0CBB-2B8F-94C2-74F08CC8501C}|ProductCatalog\\ProductCatalog.csproj|solutionrelative:productcatalog\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ADF3726-0CBB-2B8F-94C2-74F08CC8501C}|ProductCatalog\\ProductCatalog.csproj|c:\\users\\sukhp\\onedrive\\desktop\\assignment2\\productcatalog\\productcatalog\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6ADF3726-0CBB-2B8F-94C2-74F08CC8501C}|ProductCatalog\\ProductCatalog.csproj|solutionrelative:productcatalog\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ADF3726-0CBB-2B8F-94C2-74F08CC8501C}|ProductCatalog\\ProductCatalog.csproj|c:\\users\\sukhp\\onedrive\\desktop\\assignment2\\productcatalog\\productcatalog\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6ADF3726-0CBB-2B8F-94C2-74F08CC8501C}|ProductCatalog\\ProductCatalog.csproj|solutionrelative:productcatalog\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ADF3726-0CBB-2B8F-94C2-74F08CC8501C}|ProductCatalog\\ProductCatalog.csproj|c:\\users\\sukhp\\onedrive\\desktop\\assignment2\\productcatalog\\productcatalog\\views\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6ADF3726-0CBB-2B8F-94C2-74F08CC8501C}|ProductCatalog\\ProductCatalog.csproj|solutionrelative:productcatalog\\views\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ADF3726-0CBB-2B8F-94C2-74F08CC8501C}|ProductCatalog\\ProductCatalog.csproj|c:\\users\\sukhp\\onedrive\\desktop\\assignment2\\productcatalog\\productcatalog\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6ADF3726-0CBB-2B8F-94C2-74F08CC8501C}|ProductCatalog\\ProductCatalog.csproj|solutionrelative:productcatalog\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ADF3726-0CBB-2B8F-94C2-74F08CC8501C}|ProductCatalog\\ProductCatalog.csproj|c:\\users\\sukhp\\onedrive\\desktop\\assignment2\\productcatalog\\productcatalog\\views\\product\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6ADF3726-0CBB-2B8F-94C2-74F08CC8501C}|ProductCatalog\\ProductCatalog.csproj|solutionrelative:productcatalog\\views\\product\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ADF3726-0CBB-2B8F-94C2-74F08CC8501C}|ProductCatalog\\ProductCatalog.csproj|c:\\users\\sukhp\\onedrive\\desktop\\assignment2\\productcatalog\\productcatalog\\views\\product\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6ADF3726-0CBB-2B8F-94C2-74F08CC8501C}|ProductCatalog\\ProductCatalog.csproj|solutionrelative:productcatalog\\views\\product\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ADF3726-0CBB-2B8F-94C2-74F08CC8501C}|ProductCatalog\\ProductCatalog.csproj|c:\\users\\sukhp\\onedrive\\desktop\\assignment2\\productcatalog\\productcatalog\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6ADF3726-0CBB-2B8F-94C2-74F08CC8501C}|ProductCatalog\\ProductCatalog.csproj|solutionrelative:productcatalog\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ADF3726-0CBB-2B8F-94C2-74F08CC8501C}|ProductCatalog\\ProductCatalog.csproj|c:\\users\\sukhp\\onedrive\\desktop\\assignment2\\productcatalog\\productcatalog\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6ADF3726-0CBB-2B8F-94C2-74F08CC8501C}|ProductCatalog\\ProductCatalog.csproj|solutionrelative:productcatalog\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ADF3726-0CBB-2B8F-94C2-74F08CC8501C}|ProductCatalog\\ProductCatalog.csproj|c:\\users\\sukhp\\onedrive\\desktop\\assignment2\\productcatalog\\productcatalog\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6ADF3726-0CBB-2B8F-94C2-74F08CC8501C}|ProductCatalog\\ProductCatalog.csproj|solutionrelative:productcatalog\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ADF3726-0CBB-2B8F-94C2-74F08CC8501C}|ProductCatalog\\ProductCatalog.csproj|c:\\users\\sukhp\\onedrive\\desktop\\assignment2\\productcatalog\\productcatalog\\views\\category\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6ADF3726-0CBB-2B8F-94C2-74F08CC8501C}|ProductCatalog\\ProductCatalog.csproj|solutionrelative:productcatalog\\views\\category\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ADF3726-0CBB-2B8F-94C2-74F08CC8501C}|ProductCatalog\\ProductCatalog.csproj|c:\\users\\sukhp\\onedrive\\desktop\\assignment2\\productcatalog\\productcatalog\\views\\category\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6ADF3726-0CBB-2B8F-94C2-74F08CC8501C}|ProductCatalog\\ProductCatalog.csproj|solutionrelative:productcatalog\\views\\category\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ADF3726-0CBB-2B8F-94C2-74F08CC8501C}|ProductCatalog\\ProductCatalog.csproj|c:\\users\\sukhp\\onedrive\\desktop\\assignment2\\productcatalog\\productcatalog\\views\\category\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6ADF3726-0CBB-2B8F-94C2-74F08CC8501C}|ProductCatalog\\ProductCatalog.csproj|solutionrelative:productcatalog\\views\\category\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ADF3726-0CBB-2B8F-94C2-74F08CC8501C}|ProductCatalog\\ProductCatalog.csproj|c:\\users\\sukhp\\onedrive\\desktop\\assignment2\\productcatalog\\productcatalog\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6ADF3726-0CBB-2B8F-94C2-74F08CC8501C}|ProductCatalog\\ProductCatalog.csproj|solutionrelative:productcatalog\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ADF3726-0CBB-2B8F-94C2-74F08CC8501C}|ProductCatalog\\ProductCatalog.csproj|c:\\users\\sukhp\\onedrive\\desktop\\assignment2\\productcatalog\\productcatalog\\data\\appdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6ADF3726-0CBB-2B8F-94C2-74F08CC8501C}|ProductCatalog\\ProductCatalog.csproj|solutionrelative:productcatalog\\data\\appdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ADF3726-0CBB-2B8F-94C2-74F08CC8501C}|ProductCatalog\\ProductCatalog.csproj|c:\\users\\sukhp\\onedrive\\desktop\\assignment2\\productcatalog\\productcatalog\\migrations\\20260209022622_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6ADF3726-0CBB-2B8F-94C2-74F08CC8501C}|ProductCatalog\\ProductCatalog.csproj|solutionrelative:productcatalog\\migrations\\20260209022622_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ADF3726-0CBB-2B8F-94C2-74F08CC8501C}|ProductCatalog\\ProductCatalog.csproj|c:\\users\\sukhp\\onedrive\\desktop\\assignment2\\productcatalog\\productcatalog\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6ADF3726-0CBB-2B8F-94C2-74F08CC8501C}|ProductCatalog\\ProductCatalog.csproj|solutionrelative:productcatalog\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ADF3726-0CBB-2B8F-94C2-74F08CC8501C}|ProductCatalog\\ProductCatalog.csproj|c:\\users\\sukhp\\onedrive\\desktop\\assignment2\\productcatalog\\productcatalog\\productcatalog.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6ADF3726-0CBB-2B8F-94C2-74F08CC8501C}|ProductCatalog\\ProductCatalog.csproj|solutionrelative:productcatalog\\productcatalog.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ADF3726-0CBB-2B8F-94C2-74F08CC8501C}|ProductCatalog\\ProductCatalog.csproj|c:\\users\\sukhp\\onedrive\\desktop\\assignment2\\productcatalog\\productcatalog\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6ADF3726-0CBB-2B8F-94C2-74F08CC8501C}|ProductCatalog\\ProductCatalog.csproj|solutionrelative:productcatalog\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 15,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\sukhp\\OneDrive\\Desktop\\Assignment2\\ProductCatalog\\ProductCatalog\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "ProductCatalog\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\sukhp\\OneDrive\\Desktop\\Assignment2\\ProductCatalog\\ProductCatalog\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "ProductCatalog\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-09T03:24:33.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\sukhp\\OneDrive\\Desktop\\Assignment2\\ProductCatalog\\ProductCatalog\\Views\\Product\\Details.cshtml",
+              "RelativeDocumentMoniker": "ProductCatalog\\Views\\Product\\Details.cshtml",
+              "ToolTip": "C:\\Users\\sukhp\\OneDrive\\Desktop\\Assignment2\\ProductCatalog\\ProductCatalog\\Views\\Product\\Details.cshtml",
+              "RelativeToolTip": "ProductCatalog\\Views\\Product\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-09T02:51:25.395Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\sukhp\\OneDrive\\Desktop\\Assignment2\\ProductCatalog\\ProductCatalog\\Views\\Product\\Delete.cshtml",
+              "RelativeDocumentMoniker": "ProductCatalog\\Views\\Product\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\sukhp\\OneDrive\\Desktop\\Assignment2\\ProductCatalog\\ProductCatalog\\Views\\Product\\Delete.cshtml",
+              "RelativeToolTip": "ProductCatalog\\Views\\Product\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-09T02:50:44.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\sukhp\\OneDrive\\Desktop\\Assignment2\\ProductCatalog\\ProductCatalog\\Views\\Product\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ProductCatalog\\Views\\Product\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\sukhp\\OneDrive\\Desktop\\Assignment2\\ProductCatalog\\ProductCatalog\\Views\\Product\\Edit.cshtml",
+              "RelativeToolTip": "ProductCatalog\\Views\\Product\\Edit.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAIwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-09T02:50:08.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\sukhp\\OneDrive\\Desktop\\Assignment2\\ProductCatalog\\ProductCatalog\\Views\\Product\\Create.cshtml",
+              "RelativeDocumentMoniker": "ProductCatalog\\Views\\Product\\Create.cshtml",
+              "ToolTip": "C:\\Users\\sukhp\\OneDrive\\Desktop\\Assignment2\\ProductCatalog\\ProductCatalog\\Views\\Product\\Create.cshtml",
+              "RelativeToolTip": "ProductCatalog\\Views\\Product\\Create.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAIwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-09T02:49:18.82Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\sukhp\\OneDrive\\Desktop\\Assignment2\\ProductCatalog\\ProductCatalog\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "ProductCatalog\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\sukhp\\OneDrive\\Desktop\\Assignment2\\ProductCatalog\\ProductCatalog\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "ProductCatalog\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAIwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-09T02:48:41.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\sukhp\\OneDrive\\Desktop\\Assignment2\\ProductCatalog\\ProductCatalog\\Views\\Category\\Details.cshtml",
+              "RelativeDocumentMoniker": "ProductCatalog\\Views\\Category\\Details.cshtml",
+              "ToolTip": "C:\\Users\\sukhp\\OneDrive\\Desktop\\Assignment2\\ProductCatalog\\ProductCatalog\\Views\\Category\\Details.cshtml",
+              "RelativeToolTip": "ProductCatalog\\Views\\Category\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-09T02:47:44.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\sukhp\\OneDrive\\Desktop\\Assignment2\\ProductCatalog\\ProductCatalog\\Views\\Category\\Delete.cshtml",
+              "RelativeDocumentMoniker": "ProductCatalog\\Views\\Category\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\sukhp\\OneDrive\\Desktop\\Assignment2\\ProductCatalog\\ProductCatalog\\Views\\Category\\Delete.cshtml",
+              "RelativeToolTip": "ProductCatalog\\Views\\Category\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-09T02:47:02.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\sukhp\\OneDrive\\Desktop\\Assignment2\\ProductCatalog\\ProductCatalog\\Views\\Category\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ProductCatalog\\Views\\Category\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\sukhp\\OneDrive\\Desktop\\Assignment2\\ProductCatalog\\ProductCatalog\\Views\\Category\\Edit.cshtml",
+              "RelativeToolTip": "ProductCatalog\\Views\\Category\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-09T02:46:30.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\sukhp\\OneDrive\\Desktop\\Assignment2\\ProductCatalog\\ProductCatalog\\Views\\Category\\Create.cshtml",
+              "RelativeDocumentMoniker": "ProductCatalog\\Views\\Category\\Create.cshtml",
+              "ToolTip": "C:\\Users\\sukhp\\OneDrive\\Desktop\\Assignment2\\ProductCatalog\\ProductCatalog\\Views\\Category\\Create.cshtml",
+              "RelativeToolTip": "ProductCatalog\\Views\\Category\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-09T02:45:50.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\sukhp\\OneDrive\\Desktop\\Assignment2\\ProductCatalog\\ProductCatalog\\Views\\Category\\Index.cshtml",
+              "RelativeDocumentMoniker": "ProductCatalog\\Views\\Category\\Index.cshtml",
+              "ToolTip": "C:\\Users\\sukhp\\OneDrive\\Desktop\\Assignment2\\ProductCatalog\\ProductCatalog\\Views\\Category\\Index.cshtml",
+              "RelativeToolTip": "ProductCatalog\\Views\\Category\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-09T02:44:56.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\sukhp\\OneDrive\\Desktop\\Assignment2\\ProductCatalog\\ProductCatalog\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "ProductCatalog\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\sukhp\\OneDrive\\Desktop\\Assignment2\\ProductCatalog\\ProductCatalog\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "ProductCatalog\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAAAGoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T02:42:46.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\sukhp\\OneDrive\\Desktop\\Assignment2\\ProductCatalog\\ProductCatalog\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "ProductCatalog\\Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\sukhp\\OneDrive\\Desktop\\Assignment2\\ProductCatalog\\ProductCatalog\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "ProductCatalog\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAADwv4oAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T02:42:00.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AppDbContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\sukhp\\OneDrive\\Desktop\\Assignment2\\ProductCatalog\\ProductCatalog\\Data\\AppDbContextFactory.cs",
+              "RelativeDocumentMoniker": "ProductCatalog\\Data\\AppDbContextFactory.cs",
+              "ToolTip": "C:\\Users\\sukhp\\OneDrive\\Desktop\\Assignment2\\ProductCatalog\\ProductCatalog\\Data\\AppDbContextFactory.cs",
+              "RelativeToolTip": "ProductCatalog\\Data\\AppDbContextFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T02:39:06.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "20260209022622_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\sukhp\\OneDrive\\Desktop\\Assignment2\\ProductCatalog\\ProductCatalog\\Migrations\\20260209022622_InitialCreate.cs",
+              "RelativeDocumentMoniker": "ProductCatalog\\Migrations\\20260209022622_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\sukhp\\OneDrive\\Desktop\\Assignment2\\ProductCatalog\\ProductCatalog\\Migrations\\20260209022622_InitialCreate.cs",
+              "RelativeToolTip": "ProductCatalog\\Migrations\\20260209022622_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T02:26:23.052Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sukhp\\OneDrive\\Desktop\\Assignment2\\ProductCatalog\\ProductCatalog\\Program.cs",
+              "RelativeDocumentMoniker": "ProductCatalog\\Program.cs",
+              "ToolTip": "C:\\Users\\sukhp\\OneDrive\\Desktop\\Assignment2\\ProductCatalog\\ProductCatalog\\Program.cs*",
+              "RelativeToolTip": "ProductCatalog\\Program.cs*",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T02:22:25.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\sukhp\\OneDrive\\Desktop\\Assignment2\\ProductCatalog\\ProductCatalog\\appsettings.json",
+              "RelativeDocumentMoniker": "ProductCatalog\\appsettings.json",
+              "ToolTip": "C:\\Users\\sukhp\\OneDrive\\Desktop\\Assignment2\\ProductCatalog\\ProductCatalog\\appsettings.json",
+              "RelativeToolTip": "ProductCatalog\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-09T02:21:51.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\sukhp\\OneDrive\\Desktop\\Assignment2\\ProductCatalog\\ProductCatalog\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "ProductCatalog\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\sukhp\\OneDrive\\Desktop\\Assignment2\\ProductCatalog\\ProductCatalog\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "ProductCatalog\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T02:20:23.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ProductCatalog.csproj",
+              "DocumentMoniker": "C:\\Users\\sukhp\\OneDrive\\Desktop\\Assignment2\\ProductCatalog\\ProductCatalog\\ProductCatalog.csproj",
+              "RelativeDocumentMoniker": "ProductCatalog\\ProductCatalog.csproj",
+              "ToolTip": "C:\\Users\\sukhp\\OneDrive\\Desktop\\Assignment2\\ProductCatalog\\ProductCatalog\\ProductCatalog.csproj",
+              "RelativeToolTip": "ProductCatalog\\ProductCatalog.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-09T02:19:47.215Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\sukhp\\OneDrive\\Desktop\\Assignment2\\ProductCatalog\\ProductCatalog\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "ProductCatalog\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\sukhp\\OneDrive\\Desktop\\Assignment2\\ProductCatalog\\ProductCatalog\\Models\\Product.cs",
+              "RelativeToolTip": "ProductCatalog\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T02:18:46.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\sukhp\\OneDrive\\Desktop\\Assignment2\\ProductCatalog\\ProductCatalog\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "ProductCatalog\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\sukhp\\OneDrive\\Desktop\\Assignment2\\ProductCatalog\\ProductCatalog\\Models\\Category.cs",
+              "RelativeToolTip": "ProductCatalog\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T02:17:26.63Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

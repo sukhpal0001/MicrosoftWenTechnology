@@ -1,0 +1,27 @@
+﻿@model ProductCatalog.Models.Product
+@{
+    ViewData["Title"] = "Product Details";
+}
+
+<div class="card shadow-sm">
+    <div class="card-body">
+        <h2 class="mb-4 text-info">Product Details</h2>
+
+        @if (!string.IsNullOrEmpty(Model.ImageUrl))
+        {
+            <div class="mb-4 text-center">
+                <img src="@Model.ImageUrl"
+                     alt="@Model.ProductName"
+                     class="img-fluid rounded shadow"
+                     style="max-height: 250px;" />
+            </div>
+        }
+
+        <p><strong>Name:</strong> @Model.ProductName</p>
+        <p><strong>Price:</strong> @Model.ProductPrice.ToString("C")</p>
+        <p><strong>Description:</strong> @Model.Description</p>
+        <p><strong>Category:</strong> @Model.Category?.CategoryName</p>
+
+        <a asp-action="Index" class="btn btn-secondary mt-3">Back to Products</a>
+    </div>
+</div>
